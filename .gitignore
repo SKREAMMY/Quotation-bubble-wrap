@@ -1,0 +1,13 @@
+/node_modules
+
+/dist
+
+/.vscode
+
+/.idea
+
+/.DS_Store
+
+# Ignore log files and temp files
+*.log
+
